@@ -191,7 +191,7 @@ tags:
    hermes profile create prodazhi-shablon
    P=prodazhi-shablon
    ```
-   Подписка MiniMax, как ключ тренинга:
+   Подписка MiniMax у сотрудника (`ustanovka/minimax.md`):
    ```
    hermes -p $P config set ANTHROPIC_BASE_URL https://api.minimax.io/anthropic
    hermes -p $P config set model.provider anthropic

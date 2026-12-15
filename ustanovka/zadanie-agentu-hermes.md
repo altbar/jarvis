@@ -1,5 +1,5 @@
 ---
-description: "Файл-задание для второй половины установки: агент сам записывает на сервер ключ модели и токен бота, поднимает Telegram и проверяет. Перетащить в OpenCode, дописать ключ MiniMax, токен бота и свой Telegram-ID."
+description: "Файл-задание для второй половины установки: агент сам записывает на сервер ключ модели и токен бота, поднимает Telegram и проверяет. Перетащить в OpenCode, дописать сообщение бота тренинга с ключом, токен бота и свой Telegram-ID."
 ---
 # Задание агенту: доведи Hermes на сервере до работающего бота
 
@@ -17,13 +17,13 @@ description: "Файл-задание для второй половины ус�
 На сервер ходи как раньше - по ключу, пользователем `agent` (алиас `ssh jarvis`, если он есть). Перед каждым шагом - одна фраза: что делаешь и зачем.
 
 1. Проверь, что Hermes стоит: `hermes --version`. Нет - поставь по шагу 2 урока, сначала `sudo apt-get install -y git libatomic1 ffmpeg ripgrep`.
-2. Модель и ключ - эти команды, с моим ключом вместо `МОЙ_КЛЮЧ`:
+2. Модель и ключ - эти команды, с моим ключом и моделью из сообщения бота вместо `МОЙ_КЛЮЧ` и `МОЯ_МОДЕЛЬ` (вида `seat07`):
    ```
-   hermes config set ANTHROPIC_BASE_URL https://api.minimax.io/anthropic
-   hermes config set ANTHROPIC_API_KEY МОЙ_КЛЮЧ
-   hermes config set model.provider anthropic
-   hermes config set model.base_url https://api.minimax.io/anthropic
-   hermes config set model MiniMax-M3
+   hermes config set LLM_GATEWAY_KEY МОЙ_КЛЮЧ
+   hermes config set providers.gateway.api https://llm.tardigradesync.com/v1
+   hermes config set providers.gateway.key_env LLM_GATEWAY_KEY
+   hermes config set model.provider gateway
+   hermes config set model.default МОЯ_МОДЕЛЬ
    hermes config set tts.provider edge
    hermes config set onboarding.profile_build off
    hermes config set timezone Asia/Novosibirsk
@@ -33,7 +33,7 @@ description: "Файл-задание для второй половины ус�
    chmod 600 ~/.hermes/.env
    ```
    Часовой пояс - моего города (Москва - `Europe/Moscow`), без него «в 9:00» значит 9:00 по часам сервера. Экрана на сервере нет, поэтому управление экраном выключаем: в Гермесе 1.0 оно включено по умолчанию.
-   Раньше ставил `model.provider custom` или другой адрес - эти команды всё исправят.
+   Раньше ставил `model.provider custom`, `custom_providers` или другой адрес - эти команды всё исправят. Имя переменной `LLM_GATEWAY_KEY` не меняй.
 3. Проверь модель: `hermes -z "привет, какая у тебя модель?"`. Ответил - дальше. Ошибка - покажи текст и чини, к боту не переходи.
 4. Telegram - с моим токеном и ID:
    ```
@@ -54,6 +54,6 @@ description: "Файл-задание для второй половины ус�
 
 ## Мои данные
 
-Ключ MiniMax (`sk-cp…`), токен бота от @BotFather и мой числовой Telegram-ID - в этом же сообщении, ниже. Чего-то не хватает - спроси одним сообщением.
+Сообщение бота тренинга с ключом (`sk-…`), адресом и моделью, токен бота от @BotFather и мой числовой Telegram-ID - в этом же сообщении, ниже. Чего-то не хватает - спроси одним сообщением.
 
 Начинай с шага 1.

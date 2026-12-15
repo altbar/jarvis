@@ -25,7 +25,7 @@ hermes config set ИМЯ значение
 | Groq (распознавание голосовых) | `GROQ_API_KEY` | `hermes config set stt.provider groq`, `hermes config set stt.language ru` |
 | Exa (поиск) | `EXA_API_KEY` | - |
 | OpenRouter | `OPENROUTER_API_KEY` | - |
-| Ключ модели MiniMax | по `ustanovka/hermes-na-vps.md`, шаг 4 | - |
+| Ключ модели (из бота тренинга, `LLM_GATEWAY_KEY`) | по `ustanovka/hermes-na-vps.md`, шаг 4 | - |
 | Токен Telegram-бота | по `ustanovka/hermes-na-vps.md`, шаг 6 | обязательно `TELEGRAM_ALLOWED_USERS` с моим ID |
 | Другой сервис | имя из его документации | - |
 

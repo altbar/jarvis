@@ -26,8 +26,8 @@ description: Каталог всех материалов тренинга. Аг
 ## Установка и подключение
 - `ustanovka/terminal.md` - что такое терминал и где он: две минуты, скачивать ничего не надо
 - `ustanovka/opencode.md` - поставить OpenCode (Mac / Windows)
-- `ustanovka/klyuch-trening.md` - **КАНОН доступа:** ключ тренинга (MiniMax), два разных адреса для Hermes и OpenCode, известная ошибка OpenCode с адресом `/anthropic`, проверка
-- `ustanovka/openrouter-klyuch.md` - свой аккаунт OpenRouter, если захочешь агрегатор моделей (на этом потоке доступ - подписка MiniMax на твоём аккаунте)
+- `ustanovka/klyuch-trening.md` - **КАНОН доступа:** ключ тренинга из бота («🔑 Ключ к нейросети»), один адрес шлюза для Hermes и OpenCode, точные команды, проверка, частые ошибки
+- `ustanovka/openrouter-klyuch.md` - свой аккаунт OpenRouter, если захочешь агрегатор моделей (на этом потоке доступ - ключ тренинга из бота)
 - `ustanovka/golos.md` - голосовой набор Handy: диктуешь, не печатаешь (Mac и Windows; модель Whisper Medium качается дома)
 - `ustanovka/hermes.md` - поставить Hermes локально: постоянный помощник
 - `ustanovka/model-podklyuchenie.md` - подключение модели к Гермесу: ключ, переключение, типичные ошибки
@@ -39,7 +39,7 @@ description: Каталог всех материалов тренинга. Аг
 - `ustanovka/granola.md` - запись встреч и созвонов: контекст в базу сам
 - `ustanovka/zadanie-agentu-server.md` - файл-задание: перетащить в OpenCode, дописать IP и пароль root, агент настраивает сервер сам
 - `ustanovka/klyuchi-agentu.md` - файл для агента, который не берёт ключ (Groq, Exa, OpenRouter и любой другой): перетащить в тот же разговор, дописать ключ, агент запишет его сам
-- `ustanovka/zadanie-agentu-hermes.md` - файл-задание на ключи и бота: перетащить в OpenCode, дописать ключ MiniMax, токен бота и свой Telegram-ID, агент записывает их на сервер сам и поднимает Telegram
+- `ustanovka/zadanie-agentu-hermes.md` - файл-задание на ключи и бота: перетащить в OpenCode, дописать сообщение бота с ключом, токен бота и свой Telegram-ID, агент записывает их на сервер сам и поднимает Telegram
 - `ustanovka/perezapusk-agenta-server.md` - файл-перезапуск, если агент упёрся на сервере (отказывается, шлёт делать руками, пишет «я в песочнице, нет ssh/Python»): новый разговор, перетащить, дописать IP и пароль root
 - `ustanovka/server-dostup.md` - сервер настраивает агент: готовый промпт с root-доступом, чем заходить по паролю на Windows и Mac, что делать, если агент отказывается, как отзываем доступ на аудите
 - `ustanovka/vps-smartape.md` - купить сервер на SmartApe: тариф, оплата, первый вход (проверенный путь, делаем до тренинга)
