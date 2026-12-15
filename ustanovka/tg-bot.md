@@ -152,6 +152,6 @@ tags:
 
 ### Hermes на сервере: бота подключает агент
 
-Агент из OpenCode визард не проходит: у него нет окна для ввода. Поэтому на сервере путь такой: заведи бота по пути B, пришли агенту в чат токен и свой числовой ID - он запишет их командами `hermes config set TELEGRAM_BOT_TOKEN …`, `TELEGRAM_ALLOWED_USERS …`, `TELEGRAM_HOME_CHANNEL …` и поставит службу `hermes gateway install`. Подробно - `ustanovka/hermes-na-vps.md`, шаг 6. Список разрешённых - именно `TELEGRAM_ALLOWED_USERS`: под другим именем Hermes его не видит, и бот открыт всем.
+Агент из OpenCode визард не проходит: у него нет окна для ввода. Поэтому на сервере путь такой: заведи бота по пути B, пришли агенту в чат токен и свой числовой ID - он запишет их командами `hermes config set TELEGRAM_BOT_TOKEN …`, `TELEGRAM_ALLOWED_USERS …`, `TELEGRAM_HOME_CHANNEL …` и поставит службу `hermes gateway install --start-now --start-on-login`. Подробно - `ustanovka/hermes-na-vps.md`, шаг 6. Список разрешённых - именно `TELEGRAM_ALLOWED_USERS`: под другим именем Hermes его не видит, и бот открыт всем.
 
 Безопасность: токен бота = полный доступ к боту. Никому не пересылай. Агенту, который ставит Hermes на твой сервер, отдать можно - на аудите второго дня токен перевыпускаем (@BotFather → `/revoke`).

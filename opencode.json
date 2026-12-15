@@ -14,5 +14,8 @@
       "resource": "git push *",
       "effect": "ask"
     }
-  ]
+  ],
+  "websearch": {
+    "provider": "tinyfish"
+  }
 }

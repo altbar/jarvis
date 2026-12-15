@@ -7,8 +7,11 @@ description: Установить скилл tg-monitor в Hermes - дайдже
 
 ## Установка (делает агент)
 Агент, поставь скилл участнику:
-1. Создай папку `tg-monitor` в `~/.hermes/skills/` и забери туда `skills/tg-monitor/SKILL.md` из хаба (raw-ссылка, база `https://raw.githubusercontent.com/altbar/jarvis/main/`).
-2. Перезапусти Hermes, проверь «какие скиллы у тебя есть?».
+1. Гермес на сервере и волт подключён по `ustanovka/hermes-na-vps.md` (шаг 5, `skills.external_dirs`) - скилл уже виден, проверь `hermes skills list | grep tg-monitor` и переходи к пробе.
+2. Иначе поставь из хаба одной командой, Гермес сам проверит файл перед установкой: `hermes skills install https://raw.githubusercontent.com/altbar/jarvis/main/skills/tg-monitor/SKILL.md --yes`. Команда не сработала - создай папку `tg-monitor` в `~/.hermes/skills/` и забери туда `skills/tg-monitor/SKILL.md` по той же ссылке.
+3. Перезапусти Hermes, проверь «какие скиллы у тебя есть?».
+
+Как это выглядит (оба пути на сервере): ![[files/screencasts/04-skills.gif]]
 
 ## Проба
 «Следи за каналами @<канал конкурента> и @<отраслевой> - собери первый дайджест». Первый прогон берет последние ~20 постов с канала.

@@ -176,11 +176,11 @@ tags:
 6. Служба:
    ```
    sudo loginctl enable-linger agent
-   hermes gateway install
-   systemctl --user status hermes-gateway --no-pager
+   hermes gateway install --start-now --start-on-login
+   systemctl --user is-active hermes-gateway
    ```
 
-**Что владелец должен увидеть:** статус `active (running)`. В личке командный бот на «сколько стоит …?» отвечает фактом из базы и называет файл.
+**Что владелец должен увидеть:** `active`. В личке командный бот на «сколько стоит …?» отвечает фактом из базы и называет файл.
 
 ## Шаг 5. Шаблон сотрудника
 

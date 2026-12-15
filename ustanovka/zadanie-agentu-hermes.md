@@ -25,8 +25,14 @@ description: "Файл-задание для второй половины ус�
    hermes config set model.base_url https://api.minimax.io/anthropic
    hermes config set model MiniMax-M3
    hermes config set tts.provider edge
+   hermes config set onboarding.profile_build off
+   hermes config set timezone Asia/Novosibirsk
+   hermes config set stt.language ru
+   hermes tools disable computer_use
+   hermes tools disable --platform telegram computer_use
    chmod 600 ~/.hermes/.env
    ```
+   Часовой пояс - моего города (Москва - `Europe/Moscow`), без него «в 9:00» значит 9:00 по часам сервера. Экрана на сервере нет, поэтому управление экраном выключаем: в Гермесе 1.0 оно включено по умолчанию.
    Раньше ставил `model.provider custom` или другой адрес - эти команды всё исправят.
 3. Проверь модель: `hermes -z "привет, какая у тебя модель?"`. Ответил - дальше. Ошибка - покажи текст и чини, к боту не переходи.
 4. Telegram - с моим токеном и ID:
@@ -36,9 +42,11 @@ description: "Файл-задание для второй половины ус�
    hermes config set TELEGRAM_HOME_CHANNEL МОЙ_ID
    sed -i '/^HERMES_ALLOWED_USERS=/d' ~/.hermes/.env
    sudo loginctl enable-linger agent
-   hermes gateway install
-   systemctl --user status hermes-gateway --no-pager
+   hermes gateway install --start-now --start-on-login
+   systemctl --user is-active hermes-gateway
+   grep -i telegram ~/.hermes/logs/gateway.log | tail -3
    ```
+   Должно быть `active` и строка `Connected to Telegram (polling mode)`. `token … was rejected` - токен вставлен не целиком.
    Список разрешённых - только `TELEGRAM_ALLOWED_USERS`. Под другим именем Hermes его не читает, и бот открыт всем. Проверка: `grep -c '^TELEGRAM_ALLOWED_USERS=.' ~/.hermes/.env` даёт 1.
    Служба должна быть одна. Уже стоит системная (`systemctl status hermes-gateway`) - пользовательскую не ставь, сделай `hermes gateway restart`.
 5. Попроси меня написать боту «привет» с телефона. Ответил - `sudo reboot`, через минуту я снова пишу боту. Ответил после перезагрузки - готово.
