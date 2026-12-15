@@ -28,7 +28,7 @@ description: Каталог всех материалов тренинга. Аг
 - `ustanovka/opencode.md` - поставить OpenCode (Mac / Windows)
 - `ustanovka/klyuch-trening.md` - **КАНОН доступа:** ключ тренинга из бота («🔑 Ключ к нейросети»), один адрес шлюза для Hermes и OpenCode, точные команды, проверка, частые ошибки
 - `ustanovka/openrouter-klyuch.md` - свой аккаунт OpenRouter, если захочешь агрегатор моделей (на этом потоке доступ - ключ тренинга из бота)
-- `ustanovka/golos.md` - голосовой набор Handy: диктуешь, не печатаешь (Mac и Windows; модель Whisper Medium качается дома)
+- `ustanovka/golos.md` - голосовой набор Handy: диктуешь, не печатаешь (Mac и Windows; модель Whisper Small качается дома)
 - `ustanovka/hermes.md` - поставить Hermes локально: постоянный помощник
 - `ustanovka/model-podklyuchenie.md` - подключение модели к Гермесу: ключ, переключение, типичные ошибки
 - `ustanovka/tg-bot.md` - свой Telegram-бот и связка с Hermes
