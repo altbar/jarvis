@@ -28,7 +28,7 @@ description: Каталог всех материалов тренинга. Аг
 - `ustanovka/opencode.md` - поставить OpenCode (Mac / Windows)
 - `ustanovka/klyuch-trening.md` - **КАНОН доступа:** ключ тренинга из бота («🔑 Ключ к нейросети»), один адрес шлюза для Hermes и OpenCode, точные команды, проверка, частые ошибки
 - `ustanovka/openrouter-klyuch.md` - свой аккаунт OpenRouter, если захочешь агрегатор моделей (на этом потоке доступ - ключ тренинга из бота)
-- `ustanovka/golos.md` - голосовой набор Handy: диктуешь, не печатаешь (Mac и Windows; модель Whisper Small качается дома)
+- `ustanovka/golos.md` - голосовой набор Handy: диктуешь, не печатаешь (Mac и Windows; модель Whisper качается дома, на слабом ноутбуке - Small)
 - `ustanovka/hermes.md` - поставить Hermes локально: постоянный помощник
 - `ustanovka/model-podklyuchenie.md` - подключение модели к Гермесу: ключ, переключение, типичные ошибки
 - `ustanovka/tg-bot.md` - свой Telegram-бот и связка с Hermes
@@ -92,6 +92,7 @@ description: Каталог всех материалов тренинга. Аг
 ## Скиллы (готовые навыки для Hermes)
 - `skills/tg-monitor/SKILL.md` - мониторинг публичных TG-каналов через t.me/s/: сбор, база, дайджест
 - `skills/web-monitor/SKILL.md` - скрейпинг и мониторинг сайтов: crawl4ai, markitdown, browser-use и когда что
+- `skills/i-have-adhd/SKILL.md` - агент без воды: начинает со следующего действия, нумерует шаги, без вступлений и прощаний. Включается командой `/i-have-adhd`, выключается «stop adhd mode». Автор Ayoub Ghriss, MIT
 - `skills/bitrix24/SKILL.md` - Битрикс24: сделки, воронка, звонки и записи, контроль отдела продаж
 
 ## Помощь
