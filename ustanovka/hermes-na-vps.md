@@ -204,6 +204,32 @@ chmod 600 ~/.hermes/.env
 > [!note] Своя подписка вместо ключа тренинга
 > Если подключаешь свой сервис с OpenAI-совместимым адресом (заканчивается на `/v1`), команды те же, со своими значениями: `providers.<имя>.api <адрес>/v1`, `providers.<имя>.key_env <ИМЯ_ПЕРЕМЕННОЙ>`, `model.provider <имя>`, `model.default <модель>`. MiniMax по адресу `/anthropic` - `ustanovka/minimax.md`.
 
+### Своя подписка ChatGPT: вход прямо в Гермесе
+
+Есть своя подписка ChatGPT (Plus и выше) - подключаем её, ключ тренинга не нужен: так Джарвис с первого дня не зависит от нашего шлюза.
+
+Вход идёт по коду. Команда печатает адрес и код и до 15 минут ждёт, пока владелец войдёт в браузере. **Агент, не запускай её обычной командой:** ты зависнешь до конца ожидания, а владелец так и не увидит код. Запускай в фоне и читай код из лога:
+
+```
+pkill -f "auth add openai-codex"
+setsid nohup ~/.local/bin/hermes auth add openai-codex --type oauth --no-browser > ~/codex-login.log 2>&1 < /dev/null &
+sleep 8; cat ~/codex-login.log
+```
+
+Отдай владельцу адрес https://auth.openai.com/codex/device и код из лога. Он входит своим ChatGPT в браузере на ноутбуке и вводит код. Если OpenAI пишет, что вход по коду выключен, - в ChatGPT: Настройки → Безопасность → включить вход по коду устройства (device code) для Codex, и запусти команды заново. Код истёк - тоже заново.
+
+Владелец сказал «ввёл» - проверь `hermes auth status openai-codex`: должно быть `logged in`. Дальше:
+
+```
+hermes config set model.provider openai-codex
+hermes config set model.base_url https://chatgpt.com/backend-api/codex
+hermes config set model.default gpt-6.2-sol
+hermes -z "Ответь одним словом: готов"
+hermes gateway restart
+```
+
+Модель не ответила - поставь `gpt-6-sol`, потом `gpt-5.6-sol`: набор моделей зависит от тарифа. Файл входа `~/.hermes/auth.json` никуда не копируй: вторая копия ломает вход у обеих. Проверка целиком - «привет» боту в Telegram.
+
 Проверка без чата и без значения ключа:
 
 ```
