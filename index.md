@@ -60,6 +60,7 @@ description: Каталог всех материалов тренинга. Аг
 - `ustanovka/rezervnaya-kopiya.md` - резервная копия сервера своими силами: настройки Гермеса без ключей раз в неделю, образ — по желанию
 - `ustanovka/prezentacii-ai.md` - презентация без дизайнера: Gamma за 5 минут, свой агент из материалов волта, брендбук из Figma
 - `ustanovka/svoy-dostup.md` - свой доступ к модели после тренинга: свой API-ключ или своя подписка ChatGPT прямо в Гермесе (hermes-na-vps.md); микрошлюз - если она нужна и в OpenCode
+- `ustanovka/besplatno-i-deshevo.md` - бесплатный и дешёвый доступ к нейросетям на 17.12.2026: OpenCode, GigaChat, Alibaba, Groq, Exa; что закрылось; правило про дешёвые аккаунты
 - `ustanovka/oplata-podpisok.md` - как купить подписку на ИИ из России (проверено 11.10.2026): ChatGPT Plus, Claude Pro с рисками, MiniMax Go, OpenRouter; как не переплатить за способ оплаты; PDF-версия - `ustanovka/kak-kupit-podpiski-na-ii.pdf`
 - `ustanovka/minimax.md` - подписка MiniMax за 22 доллара: ключ подписки и подключение
 - `ustanovka/kimi.md` - подписка Kimi Code за 39 долларов: консоль ключей и подключение
